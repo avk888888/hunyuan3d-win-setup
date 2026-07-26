@@ -1,0 +1,15 @@
+{
+    "Hunyuan3D-2": {
+        "_enable_texture_gen": true,
+        "_model_select": "--mini",
+        "--turbo": true,
+        "--enable_t23d": false,
+        "--profile": "4"
+    },
+    "global_settings": {
+        "HTTP_PROXY": "",
+        "HTTPS_PROXY": "",
+        "PIP_INDEX_URL": "",
+        "HF_ENDPOINT": ""
+    }
+}
